@@ -6,9 +6,11 @@
 host_vars/
 group_vars/
 config/
+node_files/
 hosts.yml
 Vagrantfile
 ansible.cfg
+netlab.snapshot.pickle
 
 # Ignore other Git repositories
 cicd/
